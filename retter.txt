@@ -1,43 +1,49 @@
-Tomatsuppe
-Kartoffel porre suppe
-Jordskokkesuppe
-Hønsekødsuppe
-Rød Pasta
-Pasta Pesto
-La Carbonara
-Pasta Bolognese
-Beluga Bolognese
 Annes pasta
-Kartoffelpizza
-Pizza Funghi e Prosciutto
-Lasagne
-Blomkålsrisotto
-Risotto
-Tortillas
-Quesadilla
-Rød Karry
-Grøn Karry
-Panang Karry
-Vietnamesiske forårsruller
-Åses Sandwich
-Tortellini salat
-Quinoa salat
-Pasta salat
-Cous Cous salat
-Pitabrød med Kylling
-Tortellini og pølser
-Tortellini i svampesauce
 BBQ Kylling og kartoffelsalat
-Kyllingelår i ovnen
-Tærte
+Beluga Bolognese
 Biksemad
-Tarteletter
+Blomkålsrisotto
 Boller i karry
-Hotdogs
-Frikadeller
-Varm leverpostej
+Burger
 Butter Chicken
 Chicken Masala
+Chili con carne
+Cous Cous salat
 Dhal
+Fiskefrikadeller på rugbrød
+Frikadeller
+Grøn Karry
+Halloumi salata
+Hotdogs
+Hønsekødsuppe
+Jordskokkesuppe
+Kartoffel porre suppe
+Kartoffelpizza
 Kartoffeltærte
-Burger
+Kyllingelår i ovnen
+La Carbonara
+Lasagne
+Panang Karry
+Pasta Bolognese
+Pasta Pesto
+Pasta salat
+Pitabrød med Kylling
+Pizza Funghi e Prosciutto
+Quesadilla
+Quinoa salat
+Risotto
+Rød Karry
+Rød Pasta
+Stegte nudler
+Stegte ris
+Tarteletter
+Tomatsuppe
+Tortellini i svampesauce
+Tortellini og pølser
+Tortellini salat
+Tortillas
+Tærte
+Varm leverpostej
+Vietnamesiske forårsruller
+Yaki Udon
+Åses Sandwich
